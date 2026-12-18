@@ -117,7 +117,7 @@ class Translator:
                   'default': ('en', 'pl', 'de'),
                   'fr': 'es'
                 }`.
-                The default key is required.
+                The `default` key is required.
 
         Raises:
             ImproperlyConfiguredError: If the configuration is internally inconsistent.
