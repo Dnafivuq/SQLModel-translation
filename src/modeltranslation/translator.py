@@ -284,11 +284,11 @@ class Translator:
                 shim=None,
                 info=FieldSerializerDecoratorInfo(
                     fields=(field,),
-                    mode='plain',
+                    mode="plain",
                     return_type=PydanticUndefined,
-                    when_used='json',
-                    check_fields=None
-                )
+                    when_used="json",
+                    check_fields=None,
+                ),
             )
             model.__pydantic_decorators__.field_serializers[serializer_name] = decorator
 
